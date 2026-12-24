@@ -1,0 +1,13 @@
+MAINTENANCE_AGENCY_ID,HEADER_ID,TABLE_ID,DIRECTION,CODE,LABEL,VALID_FROM,VALID_TO
+FREEBIRD,F_25.02.b_X0029,F_25.02.b,X,0029,Collateral obtained by taking possession other than collateral classified as Property Plant and Equipment (PP&E),2026-03-01,9999-12-31
+FREEBIRD,F_25.02.b_X0040,F_25.02.b,X,0040,Carrying amount,2026-03-01,9999-12-31
+FREEBIRD,F_25.02.b_X0058,F_25.02.b,X,0058,Vintage: Recognition in balance sheet for,2026-03-01,9999-12-31
+FREEBIRD,F_25.02.b_X0059,F_25.02.b,X,0059,<= 2 years,2026-03-01,9999-12-31
+FREEBIRD,F_25.02.b_X0070,F_25.02.b,X,0070,Carrying amount,2026-03-01,9999-12-31
+FREEBIRD,F_25.02.b_X0089,F_25.02.b,X,0089,> 2 years <= 5 years,2026-03-01,9999-12-31
+FREEBIRD,F_25.02.b_X0100,F_25.02.b,X,0100,Carrying amount,2026-03-01,9999-12-31
+FREEBIRD,F_25.02.b_X0119,F_25.02.b,X,0119,> 5 years,2026-03-01,9999-12-31
+FREEBIRD,F_25.02.b_X0130,F_25.02.b,X,0130,Carrying amount,2026-03-01,9999-12-31
+FREEBIRD,F_25.02.b_X0149,F_25.02.b,X,0149,Of which:  Non-current assets held-for-sale,2026-03-01,9999-12-31
+FREEBIRD,F_25.02.b_X0160,F_25.02.b,X,0160,Carrying amount,2026-03-01,9999-12-31
+FREEBIRD,F_25.02.b_Y0120,F_25.02.b,Y,0120,Number of Collateral obtained by taking possession,2026-03-01,9999-12-31
